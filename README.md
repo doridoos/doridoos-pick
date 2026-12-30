@@ -157,8 +157,13 @@ python3 scripts/validate_items.py      # 데이터 검증
 python3 scripts/screenshot.py          # downloads/pick-hub-preview.png 등 갱신
 ```
 
-## 배포
+## 배포 (2026-12-31 연결 완료)
 
-- 저장소: GitHub `doridoos/doridoos-pick` (정적 사이트, 빌드 명령 없음, 출력 디렉터리 `/`)
-- 호스팅: Cloudflare Pages 프로젝트 → 커스텀 도메인 `pick.doridoos.store` (같은 Cloudflare 계정의 `doridoos.store` 존에 CNAME 자동 생성). `talk.doridoos.store`·`my-agenttalk` Worker는 건드리지 않습니다.
+- 저장소: GitHub [`doridoos/doridoos-pick`](https://github.com/doridoos/doridoos-pick) (public, `main`)
+- 호스팅: Cloudflare Pages 프로젝트 **`doridoos-pick`** — Git 연결(`main` push 시 자동 배포), 빌드 명령 없음, 출력 디렉터리 `/`
+  - 기본 주소: https://doridoos-pick.pages.dev
+  - 커스텀 도메인: https://pick.doridoos.store (존 `doridoos.store`에 CNAME `pick` → `doridoos-pick.pages.dev`, Cloudflare가 자동 생성)
+  - `talk.doridoos.store`·`my-agenttalk` Worker와는 별개 서비스이며 건드리지 않습니다.
+- Cloudflare의 GitHub App(`Cloudflare Workers and Pages`) 저장소 접근에 `doridoos-pick`을 추가했습니다(기존 `my-agenttalk-v1` 유지).
 - `data/items.json`은 `_headers`의 `no-cache`로 설정해 push 직후 갱신이 바로 보이게 합니다.
+- 참고: `doridoos.store` 존에 Cloudflare 관리 robots.txt(콘텐츠 신호)가 켜져 있어 커스텀 도메인의 `/robots.txt`에는 존 관리 문구가 함께 내려옵니다. (`*.pages.dev`는 저장소의 robots.txt 그대로)
