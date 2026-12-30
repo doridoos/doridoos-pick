@@ -249,27 +249,123 @@
     {
       "id": "03",
       "category": "health",
-      "status": "coming",
+      "status": "published",
       "type": "product",
-      "title": "오메가3 1,000mg당 단가 비교",
-      "headline": "준비 중",
+      "title": "오메가3 1,000mg당 단가 비교 — 384원 vs 1,156원",
+      "headline": "384원 vs 1,156원",
       "subtitle": "EPA+DHA 1,000mg당 가격으로 rTG·EE 4종 비교",
-      "summary": "한 통 가격이 아니라 EPA+DHA 1,000mg당 가격과 하루 비용으로 비교해 곧 올립니다.",
+      "summary": "한 통 가격이 아니라 EPA+DHA 1,000mg당 가격과 하루 비용으로 rTG·EE 4종을 줄 세웠습니다. 같은 오메가3라도 단가가 3배 차이입니다.",
       "keywords": [
         "오메가3",
         "rTG",
         "알티지",
+        "EE",
         "EPA",
         "DHA",
         "건강기능식품",
         "건강",
-        "영양제"
+        "영양제",
+        "뉴트리코스트",
+        "닥터스베스트",
+        "블랙모어스",
+        "네이처메이드"
       ],
-      "checkedAt": "",
+      "checkedAt": "2026-12-31",
+      "unitLabel": "EPA+DHA 1,000mg당",
+      "unitSuffix": "1,000mg",
+      "priceCaption": "EPA+DHA 1,000mg당",
       "disclosure": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
-      "offers": [],
-      "notes": [],
-      "blog": null
+      "offers": [
+        {
+          "name": "뉴트리코스트 고용량 오메가3 2,500mg 120캡슐 40일분 EPA 1,200mg DHA 910mg",
+          "shortName": "뉴트리코스트 고용량 오메가3",
+          "brand": "뉴트리코스트",
+          "spec": "120캡슐 · 40일분",
+          "price": 32400,
+          "listPrice": 40500,
+          "discountPct": 20,
+          "unitValue": 384,
+          "rating": 4.9,
+          "reviews": 1252,
+          "note": "EE · 하루 3캡슐(EPA 1,200mg+DHA 910mg, 2,110mg) · 하루 810원",
+          "badge": "1,000mg당 최저가",
+          "url": "https://naver.me/xKyw6m7Q"
+        },
+        {
+          "name": "닥터스베스트 정제된 클리어 오메가3 피쉬 오일 1000mg 120정, 1개",
+          "shortName": "닥터스베스트 클리어 오메가3",
+          "brand": "닥터스베스트",
+          "spec": "120정 · 60일분",
+          "price": 30460,
+          "listPrice": 30460,
+          "discountPct": 0,
+          "unitValue": 423,
+          "note": "EE · 하루 2정(EPA 800mg+DHA 400mg, 1,200mg) · 하루 508원 · 후기 0건 신규 상품",
+          "badge": "",
+          "url": "https://naver.me/GArubvRs"
+        },
+        {
+          "name": "블랙모어스 알티지 오메가3 호주 작은알 오메가쓰리 RTG 피쉬오일 미니 80캡슐, 1개",
+          "shortName": "블랙모어스 알티지 미니",
+          "brand": "블랙모어스",
+          "spec": "80캡슐 · 40일분",
+          "price": 18900,
+          "listPrice": 23900,
+          "discountPct": 21,
+          "unitValue": 788,
+          "rating": 4.87,
+          "reviews": 1963,
+          "note": "rTG · 하루 2캡슐(EPA+DHA 600mg) · 하루 473원",
+          "badge": "",
+          "url": "https://naver.me/GcAz1e0r"
+        },
+        {
+          "name": "네이처메이드 슈퍼 RTG 오메가3 900mg 40캡슐, 1개",
+          "shortName": "네이처메이드 슈퍼 RTG",
+          "brand": "네이처 메이드",
+          "spec": "40캡슐 · 20일분",
+          "price": 20800,
+          "listPrice": 25000,
+          "discountPct": 17,
+          "unitValue": 1156,
+          "rating": 4.87,
+          "reviews": 449,
+          "note": "rTG · 하루 2캡슐(EPA+DHA 900mg) · 하루 1,040원 · 라벨 섭취량 확인",
+          "badge": "",
+          "url": "https://naver.me/xJc7mR4V"
+        }
+      ],
+      "notes": [
+        "뉴트리코스트 해외 공식몰 DHA 표기 차이(850mg 기준 약 395원), 닥터스베스트 리뷰 0건, 네이처메이드 라벨 섭취량 확인.",
+        "할인가·평점·리뷰 수는 2026-12-31 네이버 쇼핑 커넥트 기준이며, 링크로 이동한 시점의 최종 가격을 확인하세요."
+      ],
+      "blog": {
+        "label": "블로그 전체 비교표 보기",
+        "title": "오메가3 EPA+DHA 1,000mg당 단가 비교 — rTG·EE 4종, 하루 비용으로 환산 (2026년 12월 31일 기준)",
+        "url": "https://m.blog.naver.com/dudoski/224537394227",
+        "publishedAt": "2026-12-31"
+      }
+    },
+    {
+      "id": "04",
+      "category": "travel",
+      "status": "coming",
+      "type": "hotel",
+      "title": "후쿠오카 역세권 호텔 4곳",
+      "headline": "준비 중",
+      "subtitle": "하카타·텐진 1박 가성비 비교",
+      "summary": "하카타역·텐진역 도보 거리와 1~2월 1박 가격·조식 조건을 같은 날짜로 정리해 곧 올립니다.",
+      "keywords": [
+        "후쿠오카",
+        "호텔",
+        "숙소",
+        "하카타",
+        "하카타역",
+        "텐진",
+        "텐진역",
+        "여행"
+      ],
+      "offers": []
     }
   ]
 }
