@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31",
+  "site": {
+    "name": "머니두스",
+    "handle": "doridoos",
+    "domain": "pick.doridoos.store",
+    "tagline": "사기 전에 딱 1분 · 번호 누르면 바로 비교표 & 링크"
+  },
+  "categories": [
+    {
+      "id": "all",
+      "label": "전체"
+    },
+    {
+      "id": "living",
+      "label": "생활·단가"
+    },
+    {
+      "id": "travel",
+      "label": "여행·호텔"
+    },
+    {
+      "id": "health",
+      "label": "건강·가전"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "category": "living",
+      "status": "published",
+      "type": "product",
+      "title": "캡슐세제 1알 단가 비교",
+      "headline": "286원 vs 630원",
+      "subtitle": "퍼실 25g vs 16.5g — 같은 1알이면 뭐가 더 싼가",
+      "summary": "같은 퍼실 디스크라도 25g·16.5g이 섞여 있어 무게로는 비교가 안 돼요. 가격 ÷ 알 수로 4종을 줄 세웠습니다.",
+      "keywords": [
+        "캡슐세제",
+        "세제",
+        "세탁세제",
+        "단가",
+        "1알",
+        "퍼실",
+        "퍼실디스크",
+        "비트",
+        "블루워시",
+        "헨켈",
+        "라이온"
+      ],
+      "checkedAt": "2026-12-30",
+      "unitLabel": "1알당",
+      "priceCaption": "1알당 단가",
+      "disclosure": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
+      "offers": [
+        {
+          "name": "비트 캡슐세제 울트라콤팩트 실내건조 40입 2개",
+          "shortName": "비트 울트라콤팩트",
+          "brand": "라이온코리아 브랜드스토어",
+          "spec": "80알",
+          "price": 22900,
+          "listPrice": 39500,
+          "discountPct": 42,
+          "unitValue": 286,
+          "rating": 4.83,
+          "reviews": 20088,
+          "note": "40입 2개(80알) · 실내건조",
+          "badge": "1알 최저가",
+          "url": "https://naver.me/GtYfZkYS"
+        },
+        {
+          "name": "퍼실 캡슐세제 디스크 딥클린 4in1 68개입, 유니버셜, 1개",
+          "shortName": "퍼실 디스크 딥클린 4in1",
+          "brand": "써니스킨",
+          "spec": "68알",
+          "price": 28900,
+          "listPrice": 29000,
+          "discountPct": 0,
+          "unitValue": 425,
+          "rating": 4.82,
+          "reviews": 203,
+          "note": "68개입 낱개 구성",
+          "badge": "",
+          "url": "https://naver.me/xbKVXJCa"
+        },
+        {
+          "name": "NEW 퍼실 캡슐세제 마이크로 효소 디스크 26개입 2개 실내건조",
+          "shortName": "퍼실 NEW 마이크로 효소",
+          "brand": "헨켈컨슈머브랜드공식몰",
+          "spec": "52알",
+          "price": 31900,
+          "listPrice": 65800,
+          "discountPct": 51,
+          "unitValue": 613,
+          "rating": 4.89,
+          "reviews": 2320,
+          "note": "신고번호 FA26-03-0001 · 무료배송·내일 도착",
+          "badge": "",
+          "url": "https://naver.me/FIcH95Mg"
+        },
+        {
+          "name": "블루워시 캡슐 세탁세제[시그니처 코튼향] 1개 30개입",
+          "shortName": "블루워시 시그니처",
+          "brand": "블루워시",
+          "spec": "30알",
+          "price": 18900,
+          "listPrice": 27000,
+          "discountPct": 30,
+          "unitValue": 630,
+          "rating": 4.92,
+          "reviews": 1260,
+          "note": "시그니처 코튼향 · 30개입",
+          "badge": "",
+          "url": "https://naver.me/I5wYTnOM"
+        }
+      ],
+      "notes": [
+        "캡슐세제는 100g당이 아니라 1알당 가격으로 비교해야 실제 쓸 때의 단가가 보입니다(7kg 이하 1알 기준).",
+        "퍼실 25g과 16.5g은 세대 차이일 뿐 표준 사용량은 똑같이 1알입니다.",
+        "할인가·평점·리뷰 수는 2026-12-30 네이버 쇼핑 커넥트 기준이며, 링크로 이동한 시점의 최종 가격을 확인하세요."
+      ],
+      "blog": {
+        "label": "블로그 전체 비교표 보기",
+        "title": "캡슐세제 1알 단가 비교 — 퍼실 25g vs 16.5g, 같은 1알이면 뭐가 더 싼가 (2026년 12월 기준)",
+        "url": "https://m.blog.naver.com/dudoski/224536645419",
+        "publishedAt": "2026-12-30"
+      },
+      "unitSuffix": "알"
+    },
+    {
+      "id": "02",
+      "category": "travel",
+      "status": "published",
+      "type": "hotel",
+      "title": "오사카 역세권 호텔 4곳",
+      "headline": "8.5만 vs 16.2만",
+      "subtitle": "난바·우메다·신사이바시 1박 가성비 비교",
+      "summary": "역에서 도보 몇 분인지, 1박 가격대와 무료취소·조식 조건을 같은 날짜(1/20~21) 조건으로 나란히 정리했습니다.",
+      "keywords": [
+        "오사카",
+        "호텔",
+        "숙소",
+        "난바",
+        "우메다",
+        "신사이바시",
+        "도톤보리",
+        "닛폰바시",
+        "소테츠",
+        "칸데오",
+        "몬토레",
+        "한큐",
+        "여행"
+      ],
+      "checkedAt": "2026-12-30",
+      "unitLabel": "1박 최저가",
+      "priceCaption": "1박 최저가",
+      "disclosure": "이 포스팅은 네이버 여행 커넥트 활동의 일환으로, 예약 발생 시 수수료를 제공받습니다.",
+      "offers": [
+        {
+          "name": "소테츠 그랜드 프레사 오사카 - 난바",
+          "nameEn": "Sotetsu Grand Fresa Osaka-Namba",
+          "shortName": "소테츠 그랜드 프레사 난바",
+          "stars": 3,
+          "area": "난바·닛폰바시(도톤보리 입구)",
+          "station": "닛폰바시역 도보 2분",
+          "stationSub": "난바역 도보 9분 · 도톤보리 입구",
+          "price": 85843,
+          "freeCancelPrice": 85843,
+          "freeCancelDeadline": "2027-01-14 22:59",
+          "breakfastPrice": 108764,
+          "rating": 8.8,
+          "naverRating": "4.5/5",
+          "naverReviews": 238,
+          "note": "도톤보리 입구 바로 앞 · 가성비",
+          "badge": "1박 최저가",
+          "url": "https://naver.me/5hoqcM87"
+        },
+        {
+          "name": "칸데오 호텔 오사카 난바",
+          "nameEn": "Candeo Hotels Osaka Namba",
+          "shortName": "칸데오 호텔 오사카 난바",
+          "stars": 4,
+          "area": "난바·도톤보리(신사이바시·도톤보리 사이)",
+          "station": "닛폰바시역 도보 5분",
+          "stationSub": "난바역 도보 11분 · 신사이바시·도톤보리 사이",
+          "price": 123242,
+          "freeCancelPrice": 130998,
+          "freeCancelDeadline": "2027-01-18 23:59",
+          "breakfastPrice": 150824,
+          "rating": 8.7,
+          "naverRating": "4.6/5",
+          "naverReviews": 257,
+          "note": "17층 대욕장·노천탕",
+          "badge": "",
+          "url": "https://naver.me/5QsmtzOm"
+        },
+        {
+          "name": "호텔 몬토레 그라스미아 오사카",
+          "nameEn": "Hotel Monterey Grasmere Osaka",
+          "shortName": "호텔 몬토레 그라스미아",
+          "stars": 4,
+          "area": "난바역 바로 위(미나토마치)",
+          "station": "난바역 도보 2분",
+          "stationSub": "JR 난바역 도보 1분 · 공항 리무진 터미널 옆",
+          "price": 141210,
+          "freeCancelPrice": 149433,
+          "freeCancelDeadline": "2027-01-16 23:00",
+          "breakfastPrice": 212357,
+          "rating": 9.0,
+          "naverRating": "4.6/5",
+          "naverReviews": 111,
+          "note": "난바역 바로 위 · 지하 마트·다이소",
+          "badge": "",
+          "url": "https://naver.me/51uh0qo8"
+        },
+        {
+          "name": "호텔한큐레스파이어오사카",
+          "nameEn": "Hotel Hankyu Respire Osaka",
+          "shortName": "호텔한큐레스파이어오사카",
+          "stars": 4,
+          "area": "우메다(그랜드 프런트 오사카 인근)",
+          "station": "오사카역 도보 5분",
+          "stationSub": "우메다역 도보 5분 · 공항 리무진 하차장 앞",
+          "price": 162458,
+          "freeCancelPrice": 162458,
+          "freeCancelDeadline": "2027-01-18 23:59",
+          "breakfastPrice": 201038,
+          "rating": 8.9,
+          "naverRating": "4.7/5",
+          "naverReviews": 303,
+          "note": "우메다 · 오사카역 지하 연결",
+          "badge": "",
+          "url": "https://naver.me/GJZ2gCQ3"
+        }
+      ],
+      "notes": [
+        "가격은 2027-01-20(수)~21(목) 1박·성인 2인·세금 포함 조건으로 2026-12-30 오후 네이버 호텔 가격비교에서 확인한 최저가입니다.",
+        "요금은 날짜·환율·예약 시점에 따라 실시간으로 바뀌니 링크에서 최종 금액을 확인하세요.",
+        "도보 시간은 구글 지도 경로 기준이며, 네이버 로그인 후 예약해야 할인·적립이 이어집니다."
+      ],
+      "blog": {
+        "label": "블로그 전체 비교표 보기",
+        "title": "오사카 역세권 호텔 4곳 1박 가성비 비교 — 난바·우메다·신사이바시 도보 거리·가격·무료취소·조식 (2026년 12월 기준)",
+        "url": "https://m.blog.naver.com/dudoski/224536709828",
+        "publishedAt": "2026-12-30"
+      },
+      "priceCondition": "1/20(수)~21(목) · 성인 2인 · 세금 포함"
+    },
+    {
+      "id": "03",
+      "category": "health",
+      "status": "coming",
+      "type": "product",
+      "title": "오메가3 1,000mg당 단가 비교",
+      "headline": "준비 중",
+      "subtitle": "EPA+DHA 1,000mg당 가격으로 rTG·EE 4종 비교",
+      "summary": "한 통 가격이 아니라 EPA+DHA 1,000mg당 가격과 하루 비용으로 비교해 곧 올립니다.",
+      "keywords": [
+        "오메가3",
+        "rTG",
+        "알티지",
+        "EPA",
+        "DHA",
+        "건강기능식품",
+        "건강",
+        "영양제"
+      ],
+      "checkedAt": "",
+      "disclosure": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다.",
+      "offers": [],
+      "notes": [],
+      "blog": null
+    }
+  ]
+}

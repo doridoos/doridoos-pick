@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>머니두스 · doridoos — 사기 전에 딱 1분</title>
+<meta name="description" content="doridoos(머니두스) 공식 링크허브. 번호를 누르면 바로 비교표와 최저가 링크가 열립니다 — 캡슐세제 1알 단가 비교, 오사카 역세권 호텔 4곳 1박 비교.">
+<meta name="theme-color" content="#F4F6F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0F17" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://pick.doridoos.store/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="머니두스 · doridoos">
+<meta property="og:title" content="머니두스 · doridoos — 사기 전에 딱 1분">
+<meta property="og:description" content="번호를 누르면 바로 비교표 & 링크. 캡슐세제 1알 단가 비교(01), 오사카 역세권 호텔 4곳(02).">
+<meta property="og:url" content="https://pick.doridoos.store/">
+<meta property="og:image" content="https://pick.doridoos.store/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="머니두스 · doridoos — 사기 전에 딱 1분">
+<meta name="twitter:description" content="번호를 누르면 바로 비교표 & 링크.">
+<meta name="twitter:image" content="https://pick.doridoos.store/assets/og.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/styles.css">
+<script>
+/* 저장된 테마를 첫 페인트 전에 적용해 깜빡임 방지 */
+(function(){try{var t=localStorage.getItem('pick-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <img class="logo" src="assets/logo-192.png" width="48" height="48" alt="doridoos D+₩ 로고">
+      <div class="brand-text">
+        <p class="eyebrow">머니두스 · 공식 링크허브</p>
+        <h1>doridoos</h1>
+      </div>
+    </div>
+    <button id="themeBtn" class="icon-btn" type="button" aria-label="다크/라이트 모드 전환" title="다크/라이트 모드 전환">
+      <svg class="ico-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7"/></svg>
+      <svg class="ico-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.2A8.3 8.3 0 0 1 9.8 3.8a8.3 8.3 0 1 0 10.4 10.4Z"/></svg>
+    </button>
+  </div>
+  <p class="tagline">사기 전에 딱 1분 · 번호 누르면 바로 비교표 &amp; 링크</p>
+</header>
+
+<div class="controls" id="controls">
+  <div class="controls-inner">
+    <div class="search">
+      <svg class="search-ico" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="번호 또는 키워드 검색 (예: 01, 세제, 오사카)" aria-label="번호 또는 키워드 검색">
+      <button id="clearQ" class="clear" type="button" aria-label="검색어 지우기" hidden>
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <nav class="chips" id="chips" aria-label="카테고리 필터"></nav>
+  </div>
+</div>
+
+<main class="wrap">
+  <p class="list-note" id="listNote" aria-live="polite"></p>
+  <section id="list" class="list" aria-label="시리즈 목록">
+    <div class="skeleton" aria-hidden="true"></div>
+    <div class="skeleton" aria-hidden="true"></div>
+  </section>
+  <div id="empty" class="empty" hidden>
+    <p class="empty-ico" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+    </p>
+    <p class="empty-title" id="emptyTitle">검색 결과가 없어요</p>
+    <p class="empty-sub">번호(01, 02…)나 키워드(세제, 오사카, 호텔…)로 다시 찾아보세요.</p>
+    <button type="button" class="reset" id="resetBtn">전체 보기</button>
+  </div>
+
+  <footer class="foot">
+    <p class="foot-brand">doridoos · 머니두스 공식 링크허브</p>
+    <p>가격·평점·요금은 확인 시점 기준이며 실제와 다를 수 있습니다.<br>제휴 링크를 통해 구매·예약하시면 일정 수수료를 받을 수 있습니다.</p>
+    <p class="copy">© 2026 doridoos</p>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div class="noscript">이 페이지는 비교표를 불러오기 위해 JavaScript가 필요합니다. <a href="https://m.blog.naver.com/dudoski/224536645419">캡슐세제 비교</a> · <a href="https://m.blog.naver.com/dudoski/224536709828">오사카 호텔 비교</a></div>
+</noscript>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
