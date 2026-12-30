@@ -1,4 +1,4 @@
-/* 머니두스 · doridoos 링크허브
+/* 단가연구소 · doridoos 링크허브
    데이터: data/items.json 하나만 수정해 push하면 페이지가 자동으로 바뀝니다. */
 (() => {
   'use strict';
