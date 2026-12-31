@@ -79,6 +79,8 @@ scripts/screenshot.py      로컬 서버 + Playwright로 390px 스크린샷
 - `offers`는 **단가(unitValue) 오름차순**으로 넣습니다. 첫 번째(또는 `badge`가 있는 항목)가 파란 강조 카드가 됩니다.
 - `unitLabel`(예: `1알당`)은 큰 가격 위 캡션, `unitSuffix`(예: `알`)는 접힌 카드의 `286원/알` 표시에 쓰입니다.
 - `headline`은 제목 아래 파란 한 줄(예: `286원 vs 630원`).
+- **제휴 채널 배지**: 상품 offer에 `"channel": "coupang"`(쿠팡 로켓배송) 또는 `"channel": "naver"`(네이버 쇼핑 커넥트)를 넣으면 바로가기 버튼 위에 채널 배지가 붙습니다(11호부터). 값이 없으면 배지 없이 기존대로 표시됩니다.
+- **제휴 고지 2종 이상**: 한 항목에 쿠팡 파트너스·네이버 커넥트처럼 여러 제휴 채널이 섮였으면 `disclosure` 대신 `"disclosures": ["쿠팡 파트너스 원문", "네이버 쇼핑 커넥트 원문"]` 배열로 넣습니다(펼침 맨 위에 줄바꿈으로 모두 표시). 검증 스크립트는 둘 다 허용합니다.
 
 ### 호텔(여행·호텔) 항목 서식
 
@@ -132,7 +134,7 @@ scripts/screenshot.py      로컬 서버 + Playwright로 390px 스크린샷
 
 ## 카테고리
 
-`data/items.json`의 `categories`에 정의: `all`(전체) · `living`(생활·단가) · `travel`(여행·호텔) · `health`(건강·가전).
+`data/items.json`의 `categories`에 정의: `all`(전체) · `living`(생활·단가) · `season`(계절·시즌, 11호부터) · `travel`(여행·호텔) · `health`(건강·가전) · `tech`(디지털·테크).
 카테고리를 새로 만들려면 `categories`에 `{"id":"…","label":"…"}`를 추가하고 해당 item의 `category`를 맞추면 됩니다.
 
 ## 검색

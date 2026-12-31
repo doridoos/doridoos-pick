@@ -32,6 +32,12 @@
     clock: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg>',
   };
 
+  /* 제휴 채널 배지 — offer.channel 값으로 구분 (쿠팡 파트너스 / 네이버 쇼핑 커넥트) */
+  const CHANNELS = {
+    coupang: { label: '쿠팡 로켓배송', cls: 'ch-coupang' },
+    naver: { label: '네이버 쇼핑 커넥트', cls: 'ch-naver' },
+  };
+
   function fmtDeadline(s) {
     const m = String(s || '').match(/^(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2})/);
     return m ? `${Number(m[2])}/${Number(m[3])} ${m[4]}:${m[5]}까지` : '';
@@ -158,6 +164,12 @@
       sub = `<b>${won(o.price)}</b>`;
     }
 
+    const channel = CHANNELS[o.channel];
+    const goLink = url ? `<a class="go" href="${esc(url)}" target="_blank" rel="noopener noreferrer sponsored" aria-label="${esc(o.shortName || o.name)} 바로가기">바로가기 ${ICON.go}</a>` : '';
+    const cta = (channel || goLink)
+      ? `<div class="offer-cta">${channel ? `<span class="ch-badge ${channel.cls}">${esc(channel.label)}</span>` : ''}${goLink}</div>`
+      : '';
+
     return `<li class="offer${isBest ? ' is-best' : ''}">
       <div class="offer-top">
         <span class="rank" aria-label="${i + 1}위">${i + 1}</span>
@@ -175,7 +187,7 @@
           <p class="big">${big}</p>
           ${sub ? `<p class="price-sub">${sub}</p>` : ''}
         </div>
-        ${url ? `<a class="go" href="${esc(url)}" target="_blank" rel="noopener noreferrer sponsored" aria-label="${esc(o.shortName || o.name)} 바로가기">바로가기 ${ICON.go}</a>` : ''}
+        ${cta}
       </div>
     </li>`;
   }
@@ -236,10 +248,18 @@
     if (has(it.checkedAt)) foot.push(`가격·정보 확인일 ${esc(String(it.checkedAt).replace(/-/g, '.'))}`);
     if (has(it.footnote)) foot.push(esc(it.footnote));
 
+    // 여러 제휴 채널이 섞인 항목은 disclosures 배열로 원문을 모두 표시
+    const disclosures = Array.isArray(it.disclosures) && it.disclosures.length
+      ? it.disclosures
+      : (has(it.disclosure) ? [it.disclosure] : []);
+    const disclosureHtml = disclosures
+      .map((d, i) => `${i === 0 ? '<b>제휴 안내</b>' : ''}${esc(d)}`)
+      .join('<br>');
+
     return `<div class="panel" id="panel-${esc(it.id)}" inert>
       <div class="panel-clip">
         <div class="panel-body">
-          <p class="disclosure">${ICON.info}<span>${has(it.disclosure) ? `<b>제휴 안내</b>${esc(it.disclosure)}` : ''}</span></p>
+          <p class="disclosure">${ICON.info}<span>${disclosureHtml}</span></p>
           ${has(it.subtitle) ? `<p class="lede">${esc(it.subtitle)}</p>` : ''}
           <ol class="offers">${offerHtml}</ol>
           ${notes}

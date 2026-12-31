@@ -364,6 +364,22 @@ svg{display:block}
 .go:active{transform:scale(.96)}
 .offer.is-best .go{box-shadow:0 6px 16px rgb(30 94 255 / .38)}
 
+/* 제휴 채널 배지 — 바로가기 버튼 위에 표시 (쿠팡 로켓배송 / 네이버 쇼핑 커넥트) */
+.offer-cta{flex:none;display:flex;flex-direction:column;align-items:stretch;gap:6px}
+.ch-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:10.5px;font-weight:800;line-height:1.2;letter-spacing:-.01em;white-space:nowrap;
+  padding:4px 8px;border-radius:999px;border:1px solid transparent;
+}
+.ch-coupang{background:rgb(234 88 12 / .12);color:#C2410C;border-color:rgb(234 88 12 / .34)}
+.ch-naver{background:rgb(3 199 90 / .14);color:#047857;border-color:rgb(3 199 90 / .40)}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .ch-coupang{color:#FDBA74;background:rgb(234 88 12 / .18);border-color:rgb(251 146 60 / .45)}
+  :root:not([data-theme="light"]) .ch-naver{color:#6EE7B7;background:rgb(16 185 129 / .18);border-color:rgb(52 211 153 / .45)}
+}
+:root[data-theme="dark"] .ch-coupang{color:#FDBA74;background:rgb(234 88 12 / .18);border-color:rgb(251 146 60 / .45)}
+:root[data-theme="dark"] .ch-naver{color:#6EE7B7;background:rgb(16 185 129 / .18);border-color:rgb(52 211 153 / .45)}
+
 /* 참고 */
 .notes{display:grid;gap:5px}
 .notes li{

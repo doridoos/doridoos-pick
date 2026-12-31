@@ -54,9 +54,15 @@ def main() -> int:
             errors.append(f"{tag}: status는 published 또는 coming이어야 합니다")
             continue
 
-        for key in ("disclosure", "headline", "unitLabel"):
+        if not it.get("disclosure") and not (isinstance(it.get("disclosures"), list) and it.get("disclosures")):
+            errors.append(f"{tag}: disclosure 누락 (disclosure 또는 disclosures 배열)")
+        for key in ("headline", "unitLabel"):
             if not it.get(key):
                 errors.append(f"{tag}: {key} 누락")
+        for j, o in enumerate(it.get("offers") or []):
+            ch = o.get("channel")
+            if ch is not None and ch not in ("coupang", "naver"):
+                errors.append(f"{tag}.offers[{j}]: channel은 coupang 또는 naver여야 합니다 ({ch!r})")
         offers = it.get("offers") or []
         if len(offers) < 2:
             errors.append(f"{tag}: offers가 2개 미만입니다")
